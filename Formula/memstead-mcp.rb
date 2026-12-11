@@ -1,25 +1,25 @@
 class MemsteadMcp < Formula
   desc "Typed project knowledge for AI agents. MCP server for Memstead: the `memstead-mcp` binary exposes typed knowledge graphs kept as markdown in git to any MCP-capable agent over JSON-RPC stdio (multi-mem, git-backed; folder workspaces served by the same engine)."
   homepage "https://memstead.com"
-  version "0.30.0"
+  version "0.31.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "46a5e2163df56312732548aa20bc0301a22cade3f101873451842906195795dd"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "f1cd88b1b93ac2f6f58280bd9215c675e92dbb778ab386c58572003f75728e22"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "21bf2e64d289a0708e92e3844bc14296628d9a719a0f805690465a8e525453f6"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "7f5b554142cc603aa0b3fd7fe1d33bc1a4f36087c90051ea275b6db3d3615dfd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6a14827c6dd59a9f7c97d8e0b3ad3acc09fd8122a54a16ca0e13304ad2950daa"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "eb4814ed8d7cd03f7d47029d36d800ff02e944813d492d88f3748ab1087639cc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e12f8f38c5d4dc29e27735e6223815161ff2c3fa5f6f8af3ec8197ba4a910eb3"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "49876c4f35592255b176705e9941b7387a85030b34bced9b0719b0825a95cd53"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
