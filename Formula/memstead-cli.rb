@@ -1,25 +1,25 @@
 class MemsteadCli < Formula
   desc "Typed project knowledge for AI agents. Command-line interface for Memstead: the `memstead` binary queries and mutates typed knowledge graphs kept as markdown in git (multi-mem, git-backed; folder workspaces served by the same engine)."
   homepage "https://memstead.com"
-  version "0.30.0"
+  version "0.31.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "89098a2dd5e7f82de508ec502202d5e12d0f77a1ef8be5f7341d7a41b1ef5c78"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "bc7ce0b1e2f1014fd4436768c52230842774ccc5633f8eb807dacbabc2f46886"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "137cd6bcc5a068bec13864bc1f64f3bcaf9b7e5b5803eb90b5af09d1dff24f2a"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "cee144bf540d570fdb6832968f851857f33985ff084b72cca6f050f302cde8b4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "febb291ebeeec176282b73172a5e9fe1a72d9eba319d1e0dc78407648f254b50"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7e6cdd8a1199b0327a535662f6fb45fba88d6e7b443fc41c8340783fd2693630"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/memstead/memstead/releases/download/v0.30.0/memstead-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "53cdaad14d2d3689fa96db779b68cea3dc76aa8d264345cea031537e386c1569"
+      url "https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "90fc6d4639573be7a4ec2e422c258c786bae9f628a4ca1d06170d153b56895bb"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
